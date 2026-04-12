@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+      --font-heading: var(--font-playfair);
+      --font-body: var(--font-inter);
+}
+
+::-webkit-scrollbar {
+      display: none;
+}
+
+body {
+      font-family: var(--font-body);
+      background-color: black; /* Recommended for this aesthetic */
+}
+
+/* Responsive Typography */
+.heading {
+      font-family: var(--font-heading);
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      line-height: 1.1;
+      color: rgb(205, 205, 205);
+}
+
+.subheading {
+      font-family: var(--font-heading);
+      font-size: clamp(1.8rem, 5vw, 3.5rem);
+      color: rgb(205, 205, 205);
+}
+
+.subsubheading {
+      font-family: var(--font-heading);
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      color: rgb(205, 205, 205);
+}
+
+.name {
+      font-family: var(--font-heading);
+      font-size: 1.1rem; /* Smaller for mobile */
+      font-weight: 400;
+}
+
+@media (min-width: 768px) {
+      .name {
+            font-size: 1.4rem;
+      }
+}
+
+*::selection {
+      background-color: #fff;
+      color: black;
+}
