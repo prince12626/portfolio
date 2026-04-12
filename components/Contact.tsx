@@ -149,11 +149,31 @@ const Contact = () => {
       const handleSubmit = async (e: React.FormEvent) => {
             e.preventDefault();
             setSending(true);
-            setTimeout(() => {
-                  setSending(false);
+            setSent(false);
+
+            try {
+                  const res = await fetch("/api/contact", {
+                        method: "POST",
+                        headers: {
+                              "Content-Type": "application/json",
+                        },
+                        body: JSON.stringify(form),
+                  });
+
+                  const data = await res.json();
+
+                  if (!res.ok) {
+                        throw new Error(data.error || "Something went wrong");
+                  }
+
                   setSent(true);
                   setForm({ name: "", email: "", message: "" });
-            }, 2000);
+            } catch (err: any) {
+                  console.error(err.message);
+                  alert(err.message); // optional: toast use kar sakta hai
+            } finally {
+                  setSending(false);
+            }
       };
 
       return (
