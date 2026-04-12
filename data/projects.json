@@ -5,7 +5,7 @@
             "description": "A full-stack realtime chat application with authentication, group messaging, and persistent conversations. Built with WebSockets for instant communication and optimized for low-latency performance.",
             "tags": ["React", "Node.js", "Socket.io", "MongoDB", "JWT"],
             "liveUrl": "https://prince-quick-chat.vercel.app/login",
-            "githubUrl": "https://github.com/Prince12626",
+            "githubUrl": "https://github.com/prince12626/QuickChat",
             "featured": true,
             "status": "live"
       },
@@ -15,7 +15,7 @@
             "description": "A full-stack analytics platform designed to process and visualize data through interactive dashboards. Focused on solving real-world monitoring problems with scalable backend architecture.",
             "tags": ["JavaScript", "Node.js", "Express", "MongoDB", "Charts"],
             "liveUrl": null,
-            "githubUrl": "https://github.com/Prince12626",
+            "githubUrl": "https://github.com/prince12626/EcoPulse",
             "featured": false,
             "status": "wip"
       },
