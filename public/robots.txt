@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Private pages ko hide karne ke liye
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /api
+
+Sitemap: https://prince-chaurasiya.vercel.app/sitemap.xml
