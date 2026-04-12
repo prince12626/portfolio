@@ -1,31 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
-import { Ratelimit } from "@upstash/ratelimit";
-import { Redis } from "@upstash/redis";
-
-// ── Upstash Rate Limiter ─────────────────────────────────────────────────────
-const ratelimit = new Ratelimit({
-      redis: Redis.fromEnv(),
-      limiter: Ratelimit.slidingWindow(3, "30 m"), // 30 min mein max 3 requests
-      analytics: true,
-});
 
 export async function POST(req: NextRequest) {
       const ip =
             req.headers.get("x-forwarded-for")?.split(",")[0].trim() ??
             "anonymous";
 
-      // Rate limit check
-      const { success } = await ratelimit.limit(ip);
-      if (!success) {
-            return NextResponse.json(
-                  { error: "Too many requests. Try again later." },
-                  { status: 429 },
-            );
-      }
-
       const { name, email, message } = await req.json();
 
-      // Validation
       if (!name?.trim() || !email?.trim() || !message?.trim()) {
             return NextResponse.json(
                   { error: "All fields are required." },
@@ -79,7 +60,7 @@ export async function POST(req: NextRequest) {
             const err = await telegramRes.json();
             console.error("Telegram error:", err);
             return NextResponse.json(
-                  { error: "Message send nahi hua, dobara try karo." },
+                  { error: "Failed to send message." },
                   { status: 500 },
             );
       }
