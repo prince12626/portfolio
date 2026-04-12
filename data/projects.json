@@ -1,30 +1,30 @@
 [
       {
             "id": 1,
-            "title": "VaultX — Password Manager",
-            "description": "Full-stack password manager with AES-256 client-side encryption, decoy vault, emergency wipe, biometric unlock, and HaveIBeenPwned breach detection.",
-            "tags": ["Next.js", "Express", "MongoDB", "Redis", "AES-256"],
-            "liveUrl": "#",
+            "title": "QuickChat — Realtime Messaging Platform",
+            "description": "A full-stack realtime chat application with authentication, group messaging, and persistent conversations. Built with WebSockets for instant communication and optimized for low-latency performance.",
+            "tags": ["React", "Node.js", "Socket.io", "MongoDB", "JWT"],
+            "liveUrl": "https://prince-quick-chat.vercel.app/login",
             "githubUrl": "https://github.com/Prince12626",
             "featured": true,
             "status": "live"
       },
       {
             "id": 2,
-            "title": "QuickId — New Tab",
-            "description": "Glassmorphism new tab extension with clock, weather, tasks, bookmarks and Unsplash wallpapers. macOS-style dock included.",
-            "tags": ["Chrome Ext", "JavaScript", "Unsplash API"],
-            "liveUrl": "#",
+            "title": "EcoPulse — Smart Analytics Platform",
+            "description": "A full-stack analytics platform designed to process and visualize data through interactive dashboards. Focused on solving real-world monitoring problems with scalable backend architecture.",
+            "tags": ["JavaScript", "Node.js", "Express", "MongoDB", "Charts"],
+            "liveUrl": null,
             "githubUrl": "https://github.com/Prince12626",
             "featured": false,
             "status": "wip"
       },
       {
             "id": 3,
-            "title": "Jarvis — AI Assistant",
-            "description": "Python-based home automation AI with STT → intent parsing → TTS pipeline and Ollama local LLM support.",
-            "tags": ["Python", "Ollama", "STT/TTS"],
-            "liveUrl": null,
+            "title": "OpenSource API — Public Developer API",
+            "description": "A publicly accessible REST API built for developers with structured endpoints and reliable performance. Designed for easy integration and practical usage in real-world applications.",
+            "tags": ["Node.js", "Express", "REST API", "Render"],
+            "liveUrl": "https://api-z2gy.onrender.com",
             "githubUrl": "https://github.com/Prince12626",
             "featured": false,
             "status": "live"
