@@ -14,7 +14,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-      title: "Prince Chaurasiya",
+      title: "Prince Chaurasiya | Full Stack Developer",
       description:
             "A curated collection of full-stack projects, real-time applications, and scalable systems, focused on clean architecture and high-performance user experiences.",
 };
