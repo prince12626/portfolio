@@ -43,7 +43,7 @@ const Hero = () => {
                         ref={headingRef}
                         className="heading text-white leading-[1.15] tracking-tight mb-5"
                   >
-                        Full-Stack Mobile and Website Developer
+                        Prince Chaurasiya – Full Stack Developer
                         <br />
                         <em
                               className="text-white/80 not-italic"
@@ -56,13 +56,14 @@ const Hero = () => {
                         ref={paraRef}
                         className="text-white/90 font-light text-[0.95rem] leading-relaxed max-w-160 mb-9"
                   >
-                        I build fast, scalable web and mobile applications —
-                        from backend APIs to pixel-perfect UIs — using the MERN
-                        stack and React Native.
+                        I am Prince Chaurasiya, a Full Stack Developer
+                        specializing in MERN stack and React Native. I build
+                        fast, scalable web and mobile applications — from
+                        backend APIs to pixel-perfect UIs.
                   </p>
                   <div ref={btnsRef} className="flex items-center gap-3.5">
                         <button className="px-6 py-2.5 rounded-full bg-white text-[#0d0d0d] text-sm font-medium hover:opacity-85 transition-opacity">
-                              View Projects
+                              View My Projects
                         </button>
                         <button className="px-6 py-2.5 rounded-full border border-white/30 text-white/70 text-sm hover:text-white hover:border-white/30 transition-all">
                               Get in touch
