@@ -16,7 +16,15 @@ const inter = Inter({
 export const metadata: Metadata = {
       title: "Prince Chaurasiya | Full Stack Developer",
       description:
-            "A curated collection of full-stack projects, real-time applications, and scalable systems, focused on clean architecture and high-performance user experiences.",
+            "Prince Chaurasiya is a Full Stack Developer specializing in MERN stack, React, and Next.js. Explore real-world projects, scalable web apps, and mobile applications built with modern technologies.",
+      keywords: [
+            "Prince Chaurasiya",
+            "Full Stack Developer",
+            "MERN Stack Developer",
+            "React Developer",
+            "Next.js Developer",
+            "Portfolio",
+      ],
 };
 
 export default function RootLayout({
