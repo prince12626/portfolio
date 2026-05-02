@@ -52,8 +52,8 @@ const socials = [
       {
             id: "instagram",
             label: "Instagram",
-            handle: "@devprincechaurasiya",
-            href: "https://instagram.com/devprincechaurasiya",
+            handle: "@devprincechaurasiyaa",
+            href: "https://www.instagram.com/devprincechaurasiyaa/",
             hoverClass: "hover:border-pink-500/40 hover:bg-pink-500/5",
             iconColor: "group-hover:text-[#E4405F]",
             svg: (
