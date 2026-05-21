@@ -181,13 +181,6 @@ const About = () => {
                                           never stopped. I build products with a
                                           focus on speed and aesthetic.
                                     </p>
-                                    <p className="text-zinc-500">
-                                          Currently building at{" "}
-                                          <span className="text-zinc-300">
-                                                EM AUR
-                                          </span>
-                                          , focusing on social networking.
-                                    </p>
                               </div>
 
                               <Link
