@@ -25,6 +25,16 @@ export const metadata: Metadata = {
             "Next.js Developer",
             "Portfolio",
       ],
+      alternates: {
+    canonical: "https://www.princechaurasiya.in",
+  },
+  openGraph: {
+    title: "Prince Chaurasiya | Full Stack Developer",
+    description: "Prince Chaurasiya is a Full Stack Developer specializing in MERN stack...",
+    url: "https://www.princechaurasiya.in",
+    siteName: "Prince Chaurasiya",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
