@@ -327,7 +327,7 @@ const Contact = () => {
                                                 Direct
                                           </h4>
                                           <a
-                                                href="mailto:official.prince.chaurasiya@gmail.com"
+                                                href="mailto:hello@princechaurasiya.in"
                                                 className="text-lg hover:text-white/60 transition-colors"
                                           >
                                                hello@princechaurasiya.in
