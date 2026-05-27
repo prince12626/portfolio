@@ -330,7 +330,7 @@ const Contact = () => {
                                                 href="mailto:official.prince.chaurasiya@gmail.com"
                                                 className="text-lg hover:text-white/60 transition-colors"
                                           >
-                                                official.prince.chaurasiya@gmail.com
+                                               hello@princechaurasiya.in
                                           </a>
                                     </div>
                               </div>
