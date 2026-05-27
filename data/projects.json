@@ -1,32 +1,12 @@
 [
       {
             "id": 1,
-            "title": "QuickChat — Realtime Messaging Platform",
-            "description": "A full-stack realtime chat application with authentication, group messaging, and persistent conversations. Built with WebSockets for instant communication and optimized for low-latency performance.",
-            "tags": ["React", "Node.js", "Socket.io", "MongoDB", "JWT"],
-            "liveUrl": "https://prince-quick-chat.vercel.app/login",
-            "githubUrl": "https://github.com/prince12626/QuickChat",
+            "title": "Spice & Ember — Restaurant Website",
+            "description": "A modern mobile-first restaurant website for an authentic North Indian cuisine brand. Features a digital menu with category filters, veg/non-veg indicators, and a warm heritage design system.",
+            "tags": ["Next.js", "TypeScript", "Tailwind CSS"],
+            "liveUrl": "https://spiceandember.princechaurasiya.in",
+            "githubUrl": "https://github.com/prince12626/Spice-And-Ember",
             "featured": true,
-            "status": "live"
-      },
-      {
-            "id": 2,
-            "title": "EcoPulse — Smart Analytics Platform",
-            "description": "A full-stack analytics platform designed to process and visualize data through interactive dashboards. Focused on solving real-world monitoring problems with scalable backend architecture.",
-            "tags": ["JavaScript", "Node.js", "Express", "MongoDB", "Charts"],
-            "liveUrl": null,
-            "githubUrl": "https://github.com/prince12626/EcoPulse",
-            "featured": false,
-            "status": "wip"
-      },
-      {
-            "id": 3,
-            "title": "OpenSource API — Public Developer API",
-            "description": "A publicly accessible REST API built for developers with structured endpoints and reliable performance. Designed for easy integration and practical usage in real-world applications.",
-            "tags": ["Node.js", "Express", "REST API", "Render"],
-            "liveUrl": "https://api-z2gy.onrender.com",
-            "githubUrl": "https://github.com/Prince12626",
-            "featured": false,
             "status": "live"
       }
 ]
