@@ -1,12 +1,27 @@
 "use client";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
+import { getCalApi } from "@calcom/embed-react";
 
 const Hero = () => {
       const headingRef = useRef<HTMLHeadingElement>(null);
       const paraRef = useRef<HTMLParagraphElement>(null);
       const btnsRef = useRef<HTMLDivElement>(null);
       const stackRef = useRef<HTMLDivElement>(null);
+
+      useEffect(() => {
+            (async function () {
+                  const cal = await getCalApi({
+                        namespace: "book-a-call",
+                  });
+
+                  cal("ui", {
+                        theme: "dark",
+                        layout: "month_view",
+                        hideEventTypeDetails: false,
+                  });
+            })();
+      }, []);
 
       useEffect(() => {
             const ctx = gsap.context(() => {
@@ -65,8 +80,13 @@ const Hero = () => {
                         <button className="px-6 py-2.5 rounded-full bg-white text-[#0d0d0d] text-sm font-medium hover:opacity-85 transition-opacity">
                               View My Projects
                         </button>
-                        <button className="px-6 py-2.5 rounded-full border border-white/30 text-white/70 text-sm hover:text-white hover:border-white/30 transition-all">
-                              Get in touch
+                        <button
+                              data-cal-namespace="book-a-call"
+                              data-cal-link="prince-chaurasiya-sxakbc/book-a-call"
+                              data-cal-config='{"layout":"month_view"}'
+                              className="px-6 py-2.5 rounded-full border border-white/30 text-white/70 text-sm hover:text-white hover:border-white/30 transition-all"
+                        >
+                              Book A Call
                         </button>
                   </div>
                   <div
