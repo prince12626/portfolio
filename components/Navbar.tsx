@@ -88,7 +88,7 @@ const Navbar = () => {
                               <Link
                                     href="/"
                                     ref={logoRef}
-                                    className="text-white name font-medium whitespace-nowrap"
+                                    className="text-white name font-bold whitespace-nowrap"
                               >
                                     Prince Chaurasiya
                               </Link>
@@ -128,7 +128,7 @@ const Navbar = () => {
                                     <a
                                           ref={ctaRef}
                                           href="mailto:official.prince.chaurasiya@gmail.com"
-                                          className="hidden sm:block px-4 py-1.5 rounded-full border border-white/20 text-white text-sm hover:bg-white/10 transition"
+                                          className="hidden sm:block px-4 bg-white/90 py-1.5 rounded-full border border-white/20 text-black text-sm transition"
                                     >
                                           Hire Me
                                     </a>

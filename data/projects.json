@@ -1,12 +1,16 @@
 [
-      {
-            "id": 1,
-            "title": "Spice & Ember — Restaurant Website",
-            "description": "A modern mobile-first restaurant website for an authentic North Indian cuisine brand. Features a digital menu with category filters, veg/non-veg indicators, and a warm heritage design system.",
-            "tags": ["Next.js", "TypeScript", "Tailwind CSS"],
-            "liveUrl": "https://spiceandember.princechaurasiya.in",
-            "githubUrl": "https://github.com/prince12626/Spice-And-Ember",
-            "featured": true,
-            "status": "live"
-      }
+  {
+    "id": 1,
+    "title": "Spice & Ember — Restaurant Website",
+    "description": "A modern mobile-first restaurant website for an authentic North Indian cuisine brand. Features a digital menu with category filters, veg/non-veg indicators, and a warm heritage design system.",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "liveUrl": "https://spiceandember.princechaurasiya.in",
+    "githubUrl": "https://github.com/prince12626/Spice-And-Ember",
+    "featured": true,
+    "status": "live"
+  }
 ]

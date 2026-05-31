@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
 
 const playfair = Playfair_Display({
       subsets: ["latin"],
@@ -102,34 +101,33 @@ export default function RootLayout({
                   className={`${playfair.variable} ${inter.variable} antialiased`}
             >
                   <body className="bg-black">
-                        <Navbar />
                         {children}
+                        <script
+                              type="application/ld+json"
+                              dangerouslySetInnerHTML={{
+                                    __html: JSON.stringify({
+                                          "@context": "https://schema.org",
+                                          "@type": "Person",
+                                          name: "Prince Chaurasiya",
+                                          url: "https://www.princechaurasiya.in",
+                                          jobTitle: "Full Stack Developer",
+                                          knowsAbout: [
+                                                "React",
+                                                "Next.js",
+                                                "Node.js",
+                                                "TypeScript",
+                                                "MERN Stack",
+                                                "Docker",
+                                                "Web Development",
+                                          ],
+                                          sameAs: [
+                                                "https://github.com/prince12626",
+                                                "https://www.linkedin.com/in/merndev-prince-chaurasiya/",
+                                          ],
+                                    }),
+                              }}
+                        />
                   </body>
-                  <script
-                        type="application/ld+json"
-                        dangerouslySetInnerHTML={{
-                              __html: JSON.stringify({
-                                    "@context": "https://schema.org",
-                                    "@type": "Person",
-                                    name: "Prince Chaurasiya",
-                                    url: "https://www.princechaurasiya.in",
-                                    jobTitle: "Full Stack Developer",
-                                    knowsAbout: [
-                                          "React",
-                                          "Next.js",
-                                          "Node.js",
-                                          "TypeScript",
-                                          "MERN Stack",
-                                          "Docker",
-                                          "Web Development",
-                                    ],
-                                    sameAs: [
-                                          "https://github.com/prince12626",
-                                          "https://www.linkedin.com/in/merndev-prince-chaurasiya/",
-                                    ],
-                              }),
-                        }}
-                  />
             </html>
       );
 }

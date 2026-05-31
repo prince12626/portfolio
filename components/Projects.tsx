@@ -24,12 +24,21 @@ const statusConfig = {
                   "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20",
             dot: "bg-emerald-400",
       },
+
+      development: {
+            label: "Development",
+            className:
+                  "bg-yellow-500/10 whitespace-nowrap text-yellow-400 border border-yellow-500/20",
+            dot: "bg-yellow-400",
+      },
+
       wip: {
             label: "In Progress",
             className:
                   "bg-yellow-500/10 whitespace-nowrap text-yellow-400 border border-yellow-500/20",
             dot: "bg-yellow-400",
       },
+
       archived: {
             label: "Archived",
             className: "bg-zinc-800/50 text-zinc-500 border border-zinc-700",
@@ -180,8 +189,11 @@ const Projects = () => {
       const itemsRef = useRef<(HTMLDivElement | null)[]>([]);
 
       const projects = projectData as Project[];
-      const featured = projects.filter((p) => p.featured);
-      const rest = projects.filter((p) => !p.featured);
+      const visibleProjects = projects.filter((p) => p.status !== "archived");
+
+      const featured = visibleProjects.filter((p) => p.featured);
+
+      const rest = visibleProjects.filter((p) => !p.featured);
 
       useEffect(() => {
             const ctx = gsap.context(() => {

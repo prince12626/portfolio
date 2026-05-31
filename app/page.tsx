@@ -9,6 +9,7 @@ import Skills from "@/components/Skills";
 import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Navbar from "@/components/Navbar";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -39,6 +40,7 @@ const page = () => {
                   <LineWaves />
                   <div className="fixed inset-0 bg-black/60 z-10" />
                   <div className="relative z-20">
+                        <Navbar />
                         <Hero />
                         <About />
                         <Skills />
