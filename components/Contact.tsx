@@ -74,7 +74,7 @@ const socials = [
             id: "whatsapp",
             label: "WhatsApp",
             handle: "Chat with me",
-            href: "https://wa.me/918368121188",
+            href: "https://wa.me/917982783567",
             hoverClass: "hover:border-green-500/40 hover:bg-green-500/5",
             iconColor: "group-hover:text-[#25D366]",
             svg: (
