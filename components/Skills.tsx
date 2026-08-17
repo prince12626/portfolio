@@ -25,7 +25,7 @@ const skillCategories = [
       },
       {
             category: "Backend",
-            skills: ["Node.js", "Express", "MongoDB", "Firebase", "Supabase"],
+            skills: ["Node.js", "Express", "MongoDB", "Firebase", "Supabase", "NestJS"],
       },
       {
             category: "Tools",
