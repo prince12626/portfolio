@@ -58,10 +58,6 @@ const Page = () => {
 
       <div className="fixed inset-0 bg-black/60 z-10" />
 
-      <div className="fixed inset-0 z-[15] pointer-events-none">
-        <RobotScene progress={progress} />
-      </div>
-
       <div className="relative z-20">
         <Navbar />
         <Hero />
@@ -69,6 +65,11 @@ const Page = () => {
         <Skills />
         <Projects />
         <Contact />
+      </div>
+
+      {/* Robot ab content ke upar (z-30), click ke liye transparent */}
+      <div className="fixed inset-0 z-30 pointer-events-none">
+        <RobotScene progress={progress} />
       </div>
     </>
   );

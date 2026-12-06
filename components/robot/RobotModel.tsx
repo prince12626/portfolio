@@ -11,11 +11,16 @@ interface RobotModelProps {
 
 const BASE_SCALE = 2;
 
+// Model ka front local +X pe hai, isliye camera ki taraf lane ke liye -90°
 const BASE_ROTATION = -Math.PI / 2;
 
+// Hero mein (right side pe) angle. Live tune se -20° aaya tha.
 const START_ROTATION = -Math.PI / 9;
 
-const END_ROTATION = -Math.PI / 9;
+// Scroll pe ek poora 360° chakkar + left pe camera ki taraf thoda right (+20°).
+// Chakkar ulti direction mein chahiye to: -Math.PI * 2 + Math.PI / 9
+// Final angle badalna ho to sirf Math.PI / 9 badlo.
+const END_ROTATION = Math.PI * 2 + Math.PI / 9;
 
 export default function RobotModel({ progress }: RobotModelProps) {
   const { scene } = useGLTF("/models/robot.glb");
@@ -72,6 +77,7 @@ export default function RobotModel({ progress }: RobotModelProps) {
       group.scale.setScalar(s);
     }
 
+    // Idle float (alag inner group, scroll animation se clash nahi karega)
     const t = state.clock.elapsedTime;
     floater.position.y = Math.sin(t * 1.4) * 0.08;
     floater.rotation.z = Math.sin(t * 0.9) * 0.03;
