@@ -3,15 +3,17 @@
 import { MutableRefObject, Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
 
-import RobotModel from "./RobotModel";
+import RobotModel, { type HeadScreen } from "./RobotModel";
 
 interface RobotSceneProps {
   progress: MutableRefObject<number>;
+  head?: MutableRefObject<HeadScreen>;
 }
 
-export default function RobotScene({ progress }: RobotSceneProps) {
+export default function RobotScene({ progress, head }: RobotSceneProps) {
   return (
     <Canvas
+      style={{ pointerEvents: "none" }}
       camera={{
         position: [0, 1, 5],
         fov: 40,
@@ -29,7 +31,7 @@ export default function RobotScene({ progress }: RobotSceneProps) {
       <directionalLight position={[-5, 2, -3]} intensity={1} />
 
       <Suspense fallback={null}>
-        <RobotModel progress={progress} />
+        <RobotModel progress={progress} head={head} />
       </Suspense>
     </Canvas>
   );
