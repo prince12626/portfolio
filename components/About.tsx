@@ -18,8 +18,9 @@ const skills = [
 ];
 
 const stats = [
-  { num: 1, suffix: "+", desc: "Years building" },
-  { num: 5, suffix: "+", desc: "Projects shipped" },
+      { num: 2, suffix: "+", desc: "Years building" },
+      { num: 3, suffix: "+", desc: "Projects shipped" },
+      { num: 10, suffix: "th", desc: "Still in school" },
 ];
 
 const About = () => {
